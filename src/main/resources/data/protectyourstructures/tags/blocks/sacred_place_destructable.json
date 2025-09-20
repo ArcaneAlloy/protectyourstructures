@@ -1,0 +1,48 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:spawner",
+    "minecraft:skeleton_skull",
+    "minecraft:wither_skeleton_skull",
+    "minecraft:raw_iron_block",
+    "minecraft:iron_block",
+    "minecraft:coal_block",
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore",
+    "minecraft:gold_ore",
+    "minecraft:deepslate_gold_ore",
+    "minecraft:deepslate_diamond_ore",
+    "minecraft:diamond_block",
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore",
+    "minecraft:lapis_ore",
+    "minecraft:deepslate_lapis_ore",
+    "minecraft:raw_gold_block",
+    "minecraft:gilded_blackstone",
+    "minecraft:gold_block",
+    "minecraft:emerald_ore",
+    "minecraft:deepslate_emerald_ore",
+    "minecraft:emerald_block",
+    "minecraft:ancient_debris",
+    "minecraft:nether_gold_ore",
+    "minecraft:nether_quartz_ore",
+    {
+      "id": "pots_and_mimics:treasure_pot",
+      "required": false
+    },
+    {
+      "id": "pots_and_mimics:nether_treasure_pot",
+      "required": false
+    },
+    {
+      "id": "pots_and_mimics:end_treasure_pot",
+      "required": false
+    },
+    {
+      "id": "bygonenether:withered_debris",
+      "required": false
+    }
+  ]
+}

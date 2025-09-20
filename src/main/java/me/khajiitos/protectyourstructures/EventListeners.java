@@ -62,7 +62,7 @@ public class EventListeners {
 
     @SubscribeEvent
     public void onBreakBlock(BlockEvent.BreakEvent e) {
-        if (e.getPlayer() != null && !e.getPlayer().getAbilities().instabuild && e.getPlayer().hasEffect(Effects.SACRED_PLACE_EFFECT) && e.getState().getBlock() != Blocks.SPAWNER) {
+        if (e.getPlayer() != null && !e.getPlayer().getAbilities().instabuild && e.getPlayer().hasEffect(Effects.SACRED_PLACE_EFFECT) && !e.getState().is(SacredPlaceMobEffect.SACRED_PLACE_DESTRUCTABLE)) {
             e.setCanceled(true);
         }
     }
