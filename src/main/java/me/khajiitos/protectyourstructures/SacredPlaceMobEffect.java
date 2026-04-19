@@ -8,7 +8,8 @@ import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.level.block.Block;
 
 public class SacredPlaceMobEffect extends MobEffect {
-    public static final TagKey<Block> SACRED_PLACE_DESTRUCTABLE = BlockTags.create(new ResourceLocation(ProtectYourStructures.MOD_ID, "sacred_place_destructable"));
+    public static final TagKey<Block> SACRED_PLACE_DESTRUCTABLE =
+            BlockTags.create(ResourceLocation.fromNamespaceAndPath(ProtectYourStructures.MOD_ID, "sacred_place_destructable"));
 
     public SacredPlaceMobEffect(MobEffectCategory category, int color) {
         super(category, color);
